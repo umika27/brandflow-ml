@@ -1,0 +1,8 @@
+openai-whisper
+torch
+ffmpeg-python
+numpy
+scipy
+sentence-transformers
+openai
+tqdm
